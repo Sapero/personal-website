@@ -1,0 +1,59 @@
+/* Color theme
+Main: #393E46
+2nd: #6D9886
+3rd: #F2E7D5
+4th: #F7F7F7
+*/
+
+@import url(https://fonts.googleapis.com/css?family=Nunito);
+
+:root { /*Variable declarations etc.*/
+    --mainColor: #393E46;
+    --secondColor: #6D9886;
+    --thirdColor: #F2E7D5;
+    --fourthColor: #F7F7F7;
+}
+body {
+    margin:0;
+    padding: 0;
+    padding-left: 10%;
+    padding-right: 10%;
+    background-color: var(--mainColor);
+    color: var(--fourthColor);
+    font-family: 'Nunito', sans-serif;
+}
+
+h1,h2,h3{
+    color: var(--secondColor);
+}
+
+h1 {
+    font-size: 4em;
+    margin-top: 30px;
+    margin-bottom: 10px;;
+}
+
+h2 {
+    margin-top: 0;
+    color: var(--thirdColor);
+}
+
+h3 {
+    margin-bottom: 0;
+}
+
+p {
+    font-size: 1.2em;
+}
+
+a {
+    text-decoration: none;
+    color: var(--thirdColor);
+    font-weight: bold;
+}
+#flexContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
