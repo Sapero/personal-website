@@ -37,7 +37,7 @@ body {
     scroll-padding-top: 5vw;
 }
 
-.fullPage h1{
+.fullPage h1, h2{
     font-size: calc(48pt*1.1);
 }
 
@@ -94,9 +94,44 @@ a {
 
 #techPage{
     background-color: var(--canvaLightGray);
-
-    scroll-margin-top: 5em;
+    color: var(--canvaBlack);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
 }
+
+#techPage p {
+    color: var(--canvaGreen);
+    font-size: calc(18px*1.2);
+    margin-top: 30px;
+    max-width: 450px;
+}
+
+#introContainer {
+    float: right;
+}
+
+#sideImagePlant {
+    float: left;
+    transform: scaleX(-1);
+    width: 30%;
+}
+
+#imageContainer{
+    display: flex;
+    flex-direction: row;
+    float:left;
+    bottom:0;
+    justify-content: flex-start;
+    width: 100%;
+    gap: 20px;
+}
+
+#imageContainer img {
+    max-height: 150px;
+}
+
 #backgroundPage{
     background-color: var(--canvaGreen);
 }
@@ -105,4 +140,12 @@ a {
 }
 #contactPage{
     background-color: var(--canvaGreen);
+}
+
+.cube{
+    width:100px;
+    height: 100px;
+    margin: 0;
+    padding: 0;
+    background-color: red;
 }
